@@ -1,0 +1,18 @@
+export const products = [
+  { id: 1, name: "Lenovo ThinkBook 14", category: "Ноутбуки та ПК", price: 32999,
+    description: "Діловий ноутбук із процесором Intel Core i7, 32 GB оперативної пам'яті та SSD на 1 TB. Версія без TrackPoint, підходить для роботи й навчання." },
+  { id: 2, name: "iPhone 15", category: "Смартфони", price: 40000,
+    description: "Смартфон з OLED-дисплеєм 6,1 дюйма, основною камерою 48 Мп і зарядкою через USB-C." },
+  { id: 3, name: "Samsung Galaxy S24", category: "Смартфони", price: 35000,
+    description: "Флагманський Android-смартфон із яскравим AMOLED-екраном 120 Гц, потужним процесором і функціями на базі ШІ." },
+  { id: 4, name: "Sony WH-1000XM5", category: "Аудіотехніка", price: 12000,
+    description: "Бездротові накладні навушники з ефективним шумозаглушенням і автономністю до 30 годин." },
+  { id: 5, name: "Kingston Fury 16 GB DDR5", category: "Комплектуючі", price: 2800,
+    description: "Модуль оперативної пам'яті DDR5 на 16 GB для настільних ПК, підтримує розгін і має радіатор для охолодження." },
+  { id: 6, name: "Xiaomi 13T", category: "Смартфони", price: 20000,
+    description: "Смартфон із 144-герцовим AMOLED-дисплеєм, камерою Leica та швидкою зарядкою 67 Вт." },
+  { id: 7, name: "JBL Tune 770NC", category: "Аудіотехніка", price: 3500,
+    description: "Бездротові навушники з активним шумозаглушенням і автономністю до 70 годин." },
+  { id: 8, name: "Samsung 980 Pro 1 TB", category: "Комплектуючі", price: 4200,
+    description: "Швидкий NVMe SSD формату M.2 на 1 TB зі швидкістю читання до 7000 МБ/с." },
+];
